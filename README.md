@@ -13,4 +13,4 @@ This repository hosts the public Privacy Policy for our internal employee app.
 ### Optional
 - To use a custom domain, add a `CNAME` file containing your domain and configure DNS.
 
-_Last updated: November 04, 2025_
+_Last updated: December 07, 2026_
